@@ -1,0 +1,6 @@
+[hook] Mesin minuman ini selalu ngasih kembalian pas tiap beli, tapi tiap sore kalengnya ilang puluhan.
+[setup] Penjaga kantin sebelahnya cuma ngeliatin sambil nyeruput kopi, sementara teknisi mesinnya santai nyender bilang sistem sensornya akurat.
+[herring] Awalnya dikira ada yang nyongkel pintu depan karena sempat ada bekas goresan kecil, tapi gemboknya utuh dan kamera lorong nggak nangkep siapa pun.
+[turn] Pas jam pulang dicek bareng, jumlah koin di laci bawah jauh lebih sedikit dari selisih kaleng yang keluar hari itu.
+[reveal] Saat panel belakang dibuka dan diagram alurnya dilacak, ada jalur peluncur tersembunyi ke loker penyimpanan di ruang sebelah yang dibuka pakai kartu akses teknisi.
+[punchline] Mesinnya memang jujur ngitung kembalian, cuma setengah kalengnya diantar langsung ke gudang pribadi sebelum nyampe ke pembeli.
